@@ -1,0 +1,4 @@
+/workspace
+*.exe
+*.o
+/build/

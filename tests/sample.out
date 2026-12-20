@@ -1,0 +1,17 @@
+Table 1: 4 0
+Table 2: 8 0
+Table 7: 1 0
+Parsa sits at table 7
+Table 7: 0 0
+Table 2: 8 0
+Table 1: 4 0
+Mehrad enters the waiting queue of table 7
+Table ID: 7
+People at the table: Parsa
+Table remaining capacity: 0
+Waiting queue length: 1
+Parsa exits!
+Table ID: 7
+People at the table: Mehrad
+Table remaining capacity: 0
+Waiting queue length: 0

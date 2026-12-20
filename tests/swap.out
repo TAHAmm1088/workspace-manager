@@ -1,0 +1,23 @@
+Parsa sits at table 7
+Paria enters the waiting queue of table 7
+Mehrad enters the waiting queue of table 7
+Parsa exits!
+Table ID: 7
+People at the table: Mehrad
+Table remaining capacity: 0
+Waiting queue length: 1
+Parsa sits at table 1
+Parsa switches seats with Mehrad!
+Table ID: 1
+People at the table: Mehrad
+Table remaining capacity: 3
+Waiting queue length: 0
+Table ID: 7
+People at the table: Parsa
+Table remaining capacity: 0
+Waiting queue length: 1
+Paria exits!
+Table ID: 7
+People at the table: Parsa
+Table remaining capacity: 0
+Waiting queue length: 0

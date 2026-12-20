@@ -1,0 +1,7 @@
+enter 1
+reserve_table 4 7
+enter 2
+reserve_table 2
+show_table_info 7
+exit 4
+show_table_info 7
